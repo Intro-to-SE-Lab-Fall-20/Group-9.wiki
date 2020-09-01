@@ -1,7 +1,7 @@
-## Feature 1
+## Feature 1: Login to Account
 
-## Feature 2
+## Feature 2: Compose, Edit, & Send Emails
 
-## Feature 3
+## Feature 3: Search & Forward Emails
 
-## Feature 4
+## Feature 4: Send Attachments
