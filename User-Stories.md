@@ -1,9 +1,17 @@
-As a user, I want to securely login to the email client.
+## Logging In
 
-As a user, I want to be able to access and view my emails.
+**User Story:** As a user, I want to login and access my emails.
 
-## Feature 2: Compose, Edit, & Send Emails
+**Substories:**
+- As a user, I want to securely login to the email client.
+- As a user, I want to be able to access and view my emails.
 
-## Feature 3: Search & Forward Emails
+**Acceptance Criteria:** 
+- The user has an interface that can be used to log in securely.
+- The user has an interface by which they can view their emails.
 
-## Feature 4: Send Attachments
+## Compose, Edit, & Send Emails
+
+## Search & Forward Emails
+
+## Send Attachments
