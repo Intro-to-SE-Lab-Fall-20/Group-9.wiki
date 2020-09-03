@@ -7,7 +7,7 @@
 - As a user, I want to be able to access and view my emails.
 
 **Acceptance Criteria:** 
-- The user has an interface that can be used to log in securely.
+- The user has an interface that can be used to login securely.
 - The user has an interface by which they can view their emails.
 
 ## Compose, Edit, & Send Emails
