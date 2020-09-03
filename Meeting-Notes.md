@@ -1,3 +1,6 @@
+## September 03, 2020
+Project team met to discuss final work required to satisfy all deliverables for sprint 1. Project team agreed to a self-imposed due date of September 04, by 5:00 PM. Jonathan is responsible for submitting SRS document on Canvas.
+
 ## September 01, 2020
 Project team determined to proceed using Python Flask for frontend development. Requirements for sprint 1 were split between each team member. Brett is contacting TA to get added to GitHub repo. Question on how much code is expected by the end of first sprint - contacting TA for clarification.
 
