@@ -1,3 +1,6 @@
+## September 10, 2020
+Team met briefly to discuss grading rubric for sprint 2. Jonathan will capture requirements for sprint 2 in Google sheets document. Team will meet again on Tuesday, September 15 after lecture to discuss work breakdown for sprint 2. Team will review tutorials on python flask over the weekend.
+
 ## September 03, 2020
 Project team met to discuss final work required to satisfy all deliverables for sprint 1. Project team agreed to a self-imposed due date of September 04, by 5:00 PM. Jonathan is responsible for submitting SRS document on Canvas.
 
