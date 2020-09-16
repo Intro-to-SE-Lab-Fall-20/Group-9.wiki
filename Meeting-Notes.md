@@ -1,3 +1,6 @@
+## September 16, 2020
+Team identified which features to develop for sprint 2. Terry & Jonathan will fully complete allowing a user to login & access emails, while Brett & Nick will make major progress on allowing a user to compose, edit, and send emails. Team agreed on work breakdown for sprint 2 (assignments given in issues). Brett will find out from TA if UML is required for class diagram of email client. Each team member will work on familiarizing themselves with CI software. 
+
 ## September 10, 2020
 Team met briefly to discuss grading rubric for sprint 2. Jonathan will capture requirements for sprint 2 in Google sheets document. Team will meet again on Tuesday, September 15 after lecture to discuss work breakdown for sprint 2. Team will review tutorials on python flask over the weekend.
 
