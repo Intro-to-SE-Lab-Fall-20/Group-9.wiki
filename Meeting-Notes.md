@@ -1,3 +1,6 @@
+## September 22, 2020
+Team reviewed status of deliverables for sprint 2. Jonathan, Terry, and Nick identified specifically which user stories they would handle for applicable deliverables. Team identified online software (sequencediagram.org) for creating sequence diagrams. Team planned to meet again on Thursday, 09/24. 
+
 ## September 16, 2020
 Team identified which features to develop for sprint 2. Terry & Jonathan will fully complete allowing a user to login & access emails, while Brett & Nick will make major progress on allowing a user to compose, edit, and send emails. Team agreed on work breakdown for sprint 2 (assignments given in issues). Brett will find out from TA if UML is required for class diagram of email client. Each team member will work on familiarizing themselves with CI software. 
 
