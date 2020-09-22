@@ -6,7 +6,7 @@
 - As a user, I want to securely login to the email client.
 - As a user, I want to be able to access and view my emails.
 
-**Acceptance Criteria:** 
+**Acceptance Criteria (Task Breakdown):** 
 - The user has an interface that can be used to login securely.
 - The user has an interface by which they can view their emails.
 
@@ -25,7 +25,7 @@
 - As a user, I want to edit composed messages.
 - As a user, I want to send emails to others.
 
-**Acceptance Criteria:** 
+**Acceptance Criteria (Task Breakdown):** 
 - The user has an interface that can be used to compose messages.
 - The user has an interface by which they can edit previously composed messages.
 - The user has an interface that can be used to send emails to other users.
@@ -38,7 +38,7 @@
 - As a user, I want to use varying search criteria to view specific emails.
 - As a user, I want to forward emails to other users.
 
-**Acceptance Criteria:** 
+**Acceptance Criteria (Task Breakdown):** 
 - The user has an interface that can be used to input various search criteria.
 - The user has an interface by which they can forward previous emails to other users.
 
@@ -49,7 +49,7 @@
 **Substories:**
 - As a user, I want to send various file types.
 
-**Acceptance Criteria:** 
+**Acceptance Criteria (Task Breakdown):** 
 - The user has an interface that can be used to attach different file types to emails.
 
 **Story Points:** 1
