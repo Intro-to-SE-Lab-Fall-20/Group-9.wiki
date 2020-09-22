@@ -10,6 +10,12 @@
 - The user has an interface that can be used to login securely.
 - The user has an interface by which they can view their emails.
 
+**Story Points:** 5
+
+**Risk & Uncertainty:** Moderate
+
+**Priority:** High
+
 ## Compose, Edit, & Send Emails
 
 **User Story:** As a user, I want to compose, edit, & send emails.
@@ -45,3 +51,9 @@
 
 **Acceptance Criteria:** 
 - The user has an interface that can be used to attach different file types to emails.
+
+**Story Points:** 1
+
+**Risk & Uncertainty:** Low
+
+**Priority:** Low
