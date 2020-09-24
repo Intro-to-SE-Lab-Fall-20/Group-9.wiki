@@ -48,11 +48,11 @@
 - The user has an interface that can be used to input various search criteria.
 - The user has an interface by which they can forward previous emails to other users.
 
-Story Points: 4
+Story Points: 3
 
 Risk & Uncertainty: Low
 
-Priority: High
+Priority: Moderate
 
 ## Send Attachments
 
