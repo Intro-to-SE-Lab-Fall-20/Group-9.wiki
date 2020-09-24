@@ -1,3 +1,6 @@
+## September 24, 2020
+Team demoed software in current state to TA during lab - demo went well and TA stated that current state satisfied deliverables for sprint 2. Team agreed to complete remaining sprint 2 deliverables by 5:00 PM Friday, 09/25 for submission on Canvas.
+
 ## September 22, 2020
 Team reviewed status of deliverables for sprint 2. Jonathan, Terry, and Nick identified specifically which user stories they would handle for applicable deliverables. Team identified online software (sequencediagram.org) for creating sequence diagrams. Team planned to meet again on Thursday, 09/24. 
 
