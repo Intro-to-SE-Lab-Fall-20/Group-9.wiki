@@ -48,6 +48,12 @@
 - The user has an interface that can be used to input various search criteria.
 - The user has an interface by which they can forward previous emails to other users.
 
+Story Points: 4
+
+Risk & Uncertainty: Low
+
+Priority: High
+
 ## Send Attachments
 
 **User Story:** As a user, I want the ability to send attachments.
