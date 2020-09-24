@@ -30,6 +30,12 @@
 - The user has an interface by which they can edit previously composed messages.
 - The user has an interface that can be used to send emails to other users.
 
+**Story Points:** 4
+
+**Risk & Uncertainty:** Low
+
+**Priority:** High
+
 ## Search & Forward Emails
 
 **User Story:** As a user, I want to search and forward emails.
