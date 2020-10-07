@@ -1,3 +1,6 @@
+## October 07, 2020
+Team met and discussed responsibilities for sprint 3. Brett & Nick will be responsible for implementing the following features in the emails client: (1) Compose, edit, & send emails (2) send attachments. Terry & Jonathan will be responsible for searching & forwarding emails. Team agreed to have version of functioning product with most features implemented in time for demo to TA on 10/15. 
+
 ## September 24, 2020
 Team demoed software in current state to TA during lab - demo went well and TA stated that current state satisfied deliverables for sprint 2. Team agreed to complete remaining sprint 2 deliverables by 5:00 PM Friday, 09/25 for submission on Canvas.
 
