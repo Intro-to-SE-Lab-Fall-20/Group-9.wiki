@@ -1,3 +1,6 @@
+## October 13, 2020
+Team met to provide update on email client progress & brief discussion concerning the group presentation. Team members confident planned goals for code development could be completed by Wednesday, 10/14 prior to demo on Thursday 10/15. Team agreed that each member will identify at least 3 GUI testing tools prior to next planned meeting on Thursday, 10/15 after lecture.   
+
 ## October 07, 2020
 Team met and discussed responsibilities for sprint 3. Brett & Nick will be responsible for implementing the following features in the emails client: (1) Compose, edit, & send emails (2) send attachments. Terry & Jonathan will be responsible for searching & forwarding emails. Team agreed to have version of functioning product with most features implemented in time for demo to TA on 10/15. 
 
