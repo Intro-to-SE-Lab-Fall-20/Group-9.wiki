@@ -1,3 +1,6 @@
+## October 15, 2020
+Team discussed progress of email client in light of demo today. All features have been implemented with some minor bugs. Team will work on identifying possible GUI testing tools for group presentation.
+
 ## October 13, 2020
 Team met to provide update on email client progress & brief discussion concerning the group presentation. Team members confident planned goals for code development could be completed by Wednesday, 10/14 prior to demo on Thursday 10/15. Team agreed that each member will identify at least 3 GUI testing tools prior to next planned meeting on Thursday, 10/15 after lecture.   
 
