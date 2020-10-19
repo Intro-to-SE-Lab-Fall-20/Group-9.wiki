@@ -6,9 +6,41 @@
 - As a user, I want to securely login to the email client.
 - As a user, I want to be able to access and view my emails.
 
-**Acceptance Criteria (Task Breakdown):** 
-- The user has an interface that can be used to login securely.
-- The user has an interface by which they can view their emails.
+**Task Breakdown:**
+- Create an interface with which to register an account.
+  - Create a page for registering an account.
+  - Create an input box to capture email address.
+  - Create an input box to capture email password.
+  - Create an input box to capture IMAP server.
+  - Create an input box to capture SMTP server.
+  - Create an input box to capture SMTP port number.
+  - Create a selection box to capture encryption type (ssl or tls).
+  - Create a button for submitting the data captured in the registration form.
+  - On submission, store the user's data locally in a database.
+- Create an interface with which to login to the email client.
+  - Create a page for registering an account.
+  - Create an input box to capture email address.
+  - Create an input box to capture email password.
+  - Create a button for submitting the data captured in the registration form.
+  - On submission, verify that the email/password pair matches one in the database. 
+    - If so, login the user. 
+    - If not, display message that the email/password pair is incorrect.
+- Create an interface that allows a user to view their emails.
+  - Create a page for viewing emails.
+  - If and only if a user is logged in, allow access to a page to view their emails.
+  - Create a button that allows syncing of emails from email server with the client.
+    - On submission, sync emails.
+
+**Acceptance Test:** 
+- Launch the email client.
+- Go to the registration page.
+- Input registration info.
+- Submit registration info.
+- Go to the login page. 
+- Input email/password pair that was registered on previous page.
+- Submit input for login; confirm login successful.
+- Select "sync mail" button.
+- Confirm emails have populated the page
 
 **Story Points:** 5
 
