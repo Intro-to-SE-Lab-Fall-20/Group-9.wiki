@@ -1,3 +1,12 @@
+## October 20, 2020
+Team met to discuss remaining requirements for sprint 3 & plan for group presentation. For sprint 3, Brett & Nick will work on coding for sending attachments. Terry & Jonathan will work on code for text editor. Team agreed to have code completed before Thursday, 10/22 in preparation for demo. Nick, Terry, & Jonathan will complete user stories before Friday at 5:00 PM. Brett will complete architecture class diagram before Friday at 5:00 PM. Each member chose a section to complete in the Software Test Plan:
+- Intro (Nick)
+- Test Methodology (Jonathan)
+- Test Deliverables (Terry)
+- Resource & Environment (Brett)
+
+For the group presentation, team will produce 18-20 slides for the approximately 13 minute presentation. Nick & Jonathan will work on the Intro & Background slides while Brett & Terry will work on the slides regarding the selected tool (Selenium). Team agreed to begin work on presentation after completion of sprint 3.
+
 ## October 15, 2020
 Team discussed progress of email client in light of demo today. All features have been implemented with some minor bugs. Team will work on identifying possible GUI testing tools for group presentation.
 
