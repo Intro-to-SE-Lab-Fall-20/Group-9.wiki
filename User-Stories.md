@@ -1,4 +1,4 @@
-## Logging In
+## Logging In & Viewing Emails
 
 **User Story:** As a user, I want to login and access my emails.
 
