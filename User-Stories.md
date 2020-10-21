@@ -93,8 +93,24 @@ Priority: Moderate
 **Substories:**
 - As a user, I want to send various file types.
 
-**Acceptance Criteria (Task Breakdown):** 
-- The user has an interface that can be used to attach different file types to emails.
+**Task Breakdown:**
+- On the page for sending emails, create an interface for sending attachments.
+  - Create a button for launching a file explorer.
+  - Create a file explorer that allows the user to select a file they want to attach.
+  - Create two buttons on the file explorer: 
+    1. To confirm the file they want to attach.
+    2. To exit the file explorer.
+- If a file has been selected through the file explorer, attach the file to the email to be sent.
+
+**Acceptance Test:** 
+- Launch the email client.
+- Go to the login page. 
+- Input email/password pair that has been previously registered (if not registered, register account).
+- Submit input for login.
+- Navigate to page to create a new email.
+- Complete the new email form input.
+- Open the attachment file explorer and select a file to attach.
+- Send the email with the attached file; confirm email was sent with attachment.
 
 **Story Points:** 1
 
