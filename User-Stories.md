@@ -76,10 +76,21 @@
 - As a user, I want to use varying search criteria to view specific emails.
 - As a user, I want to forward emails to other users.
 
-**Acceptance Criteria (Task Breakdown):** 
-- The user has an interface that can be used to input various search criteria.
-- The user has an interface by which they can forward previous emails to other users.
-
+**Task Breakdown:** 
+- Create an interface to search for emails
+  - create a search button
+  - create a text box to enter search criteria
+  - create forward button
+  
+**Acceptance Test:**
+- Launch the email client
+- Go to the login page
+- Input email/password pair that has been previously registered (if not registered, register account)
+- Submit input for login
+- Navigate to page to search email
+- Search for email in search box
+- Select email to forward
+- Forward the email
 Story Points: 3
 
 Risk & Uncertainty: Low
