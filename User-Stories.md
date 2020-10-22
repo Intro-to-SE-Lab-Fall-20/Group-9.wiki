@@ -91,6 +91,7 @@
 - Search for email in search box
 - Select email to forward
 - Forward the email
+
 Story Points: 3
 
 Risk & Uncertainty: Low
