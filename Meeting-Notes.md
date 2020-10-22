@@ -1,3 +1,6 @@
+## October 22, 2020
+Team met briefly to discuss updates before demo today. Currently, the client only lacks a fully functioning text editor for sending/forwarding emails; Terry & Jonathan expect to have this completed before the demo. Team is on track to have all deliverables completed by Friday, 10/23 at 5:00 PM.
+
 ## October 20, 2020
 Team met to discuss remaining requirements for sprint 3 & plan for group presentation. For sprint 3, Brett & Nick will work on coding for sending attachments. Terry & Jonathan will work on code for text editor. Team agreed to have code completed before Thursday, 10/22 in preparation for demo. Nick, Terry, & Jonathan will complete user stories before Friday at 5:00 PM. Brett will complete architecture class diagram before Friday at 5:00 PM. Each member chose a section to complete in the Software Test Plan:
 - Intro (Nick)
