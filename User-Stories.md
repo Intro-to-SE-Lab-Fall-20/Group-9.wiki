@@ -57,10 +57,23 @@
 - As a user, I want to edit composed messages.
 - As a user, I want to send emails to others.
 
-**Acceptance Criteria (Task Breakdown):** 
-- The user has an interface that can be used to compose messages.
-- The user has an interface by which they can edit previously composed messages.
-- The user has an interface that can be used to send emails to other users.
+**Task Breakdown:** 
+- Create an interface that will be used to Compose, Edit, & Send Emails.
+  - Create a "To" submission area to allow users to specify the receiver of the email.
+  - Create a "Subject" submission area to allow users to present a topic for emails.
+  - Create a "Content" submission area to allow users to compose emails.
+  - Integrate the "Summernote" text editor to allow users to edit the body of emails.
+  - Create a "Send" button so that users can finalize and send their emails.
+
+**Acceptance Test:**
+- Launch email client
+- Go to "Compose Message" in the navbar
+- Input "To" information
+- Input "Subjet" information
+- Input "Content" information
+- Edit content using "Summernote" text editor
+- Use the "Send" button to finalize and send the email.
+- Confirm that the Email has been sent.
 
 **Story Points:** 4
 
