@@ -104,6 +104,7 @@
 - Search for email in search box
 - Select email to forward
 - Forward the email
+- Confirm that email has been forwarded
 
 Story Points: 3
 
