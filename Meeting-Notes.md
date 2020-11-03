@@ -1,3 +1,6 @@
+## November 03, 2020
+Team met to discuss responsibilities for sprint 04. Nick & Jonathan will work together on one requirement while Terry & Brett will work on another. TBD which requirements for which team by Wednesday morning. Jonathan will implement GUI interface for downloading attachments.
+
 ## October 22, 2020
 Team met briefly to discuss updates before demo today. Currently, the client only lacks a fully functioning text editor for sending/forwarding emails; Terry & Jonathan expect to have this completed before the demo. Team is on track to have all deliverables completed by Friday, 10/23 at 5:00 PM.
 
